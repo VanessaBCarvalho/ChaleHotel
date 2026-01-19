@@ -12,7 +12,7 @@ body{
 }
 
 #container{
-    background: #ede9cc;
+    background: #ede9cc url(../Imagens/bg-container.png) top center repeat-y;
     margin: 0 auto;
     min-width: 740px;
     max-width: 1180px;
@@ -123,4 +123,78 @@ ul#navegacao{
     width: 226px;
     height: 164px;
     float: right;
+}
+
+/* Área de conteúdos*/
+
+#area-principal{
+    float: left;
+    width: 50%;
+    background: url(../Imagens/bg-area-principal.png) top left repeat-x;
+    padding: 15px 0px;
+}
+
+#area-lateral{
+    float: right;
+    width: 50%;
+    background: url(../Imagens/bg-area-lateral.png) top left repeat-x;
+    padding: 20px 0px;
+}
+
+
+.conteudo{
+    margin: 0 auto;
+    width: 90%;
+    
+}
+
+#rodape{
+    clear: both;
+    padding: 16px;
+    background: #fff url(../Imagens/bg-rodape.png) repeat-x top;
+    color: #7d7640;
+}
+
+/* Formatações de textos*/
+h2{
+    color: #7d7640;
+
+    font-size: 1.1em;
+    padding: 5px 0px;
+}
+
+p{
+    font-size: 1em;
+    margin-bottom: 10px;
+}
+
+/* Formatação Area Lateral*/
+
+#lista-chale li{
+    padding: 8px;
+    border-bottom: 1px solid #f3efcb;
+    height: 6em;
+}
+
+#lista-chale li a img{
+    float: left;
+    margin-right: 8px;
+}
+
+#lista-chale li a h3{
+    font-size: 1.0em;
+    padding: 5px 0;
+    color:#615b2d;
+    background: url(../Imagens/ornamento.png) no-repeat center right;
+}
+
+#lista-chale li a p{
+    font-size: 0.8em;
+    color: #000;
+    
+}
+
+#lista-chale li:hover{
+    background: #f6f3d6;
+    cursor: pointer;
 }
